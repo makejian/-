@@ -1,0 +1,5 @@
+librosa>=0.10.2
+numpy>=1.26.4
+streamlit>=1.40.0
+torch>=2.4.0
+torchlibrosa>=0.1.0
